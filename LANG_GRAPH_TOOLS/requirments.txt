@@ -1,0 +1,78 @@
+# Virtual Environment, Upgrade Pip and Install requirments.txt
+# 1. Environment->python -m venv venv | Activate->venv\scripts\Activate
+# 2. Upgrade PIP->python -m pip install --upgrade pip
+# 3. Requirements File->pip install -r requirments.txt
+
+# Lang Chain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-classic
+
+# Lang Graph
+langgraph
+langgraph-checkpoint-sqlite
+
+# Google Gemini Integration
+langchain-google-genai
+google-generativeai
+google-genai
+
+# Environment Variable Management
+python-dotenv
+
+# Hugging Face Integration
+langchain-huggingface
+huggingface_hub
+transformers
+sentence-transformers
+tokenizers
+safetensors
+
+# Vector Stores
+sqlite-vec
+
+# Web Search
+ddgs
+
+# Streamlit UI
+streamlit
+
+# Jupiter
+jupyter
+notebook
+
+# Data Processing
+numpy
+pandas
+pyarrow
+pillow
+
+# Machine Learning
+scikit-learn
+scipy
+torch
+
+# Database / ORM
+SQLAlchemy
+aiosqlite
+
+# HTTP Requests
+requests
+
+# API / Server
+uvicorn
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Utilities
+PyYAML
+rich
+tqdm
+
+
+# RUN->jupyter notebook
+pip install jupyter
